@@ -1,5 +1,12 @@
 [
   {
+    "name": "unknown",
+    "number": "02119785411",
+    "duration": "101",
+    "type": "outgoing",
+    "timestamp": "2026-11-30T13:27:53"
+  },
+  {
     "name": "Ruth",
     "number": "0284125458",
     "duration": "175",
