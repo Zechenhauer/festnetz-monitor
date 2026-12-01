@@ -2,6 +2,13 @@
   {
     "name": "unknown",
     "number": "02025683331010",
+    "duration": "399",
+    "type": "outgoing",
+    "timestamp": "2026-12-01T15:03:33"
+  },
+  {
+    "name": "unknown",
+    "number": "02025683331010",
     "duration": "777",
     "type": "outgoing",
     "timestamp": "2026-11-30T15:16:58"
