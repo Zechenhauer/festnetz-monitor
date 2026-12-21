@@ -2,6 +2,13 @@
   {
     "name": "Hautarzt Heinz",
     "number": "90340",
+    "duration": "474",
+    "type": "outgoing",
+    "timestamp": "2026-12-21T11:25:32"
+  },
+  {
+    "name": "Hautarzt Heinz",
+    "number": "90340",
     "duration": "0",
     "type": "outgoing",
     "timestamp": "2026-12-21T11:16:48"
