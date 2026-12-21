@@ -1,5 +1,12 @@
 [
   {
+    "name": "Hautarzt Heinz",
+    "number": "90340",
+    "duration": "0",
+    "type": "outgoing",
+    "timestamp": "2026-12-21T11:16:48"
+  },
+  {
     "name": "unknown",
     "number": "08003638469",
     "duration": "480",
