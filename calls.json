@@ -1,5 +1,12 @@
 [
   {
+    "name": "unknown",
+    "number": "54238",
+    "duration": "495",
+    "type": "outgoing",
+    "timestamp": "2026-12-22T12:40:07"
+  },
+  {
     "name": "Heesters, Karin",
     "number": "028456583",
     "duration": "487",
