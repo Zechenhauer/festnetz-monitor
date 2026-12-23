@@ -1,5 +1,12 @@
 [
   {
+    "name": "Rustica",
+    "number": "51346",
+    "duration": "43",
+    "type": "outgoing",
+    "timestamp": "2026-12-23T18:10:49"
+  },
+  {
     "name": "unknown",
     "number": "54238",
     "duration": "196",
