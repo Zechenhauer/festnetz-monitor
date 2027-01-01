@@ -2,6 +2,13 @@
   {
     "name": "unknown",
     "number": "54238",
+    "duration": "561",
+    "type": "outgoing",
+    "timestamp": "2027-01-01T17:56:23"
+  },
+  {
+    "name": "unknown",
+    "number": "54238",
     "duration": "0",
     "type": "outgoing",
     "timestamp": "2027-01-01T17:40:05"
