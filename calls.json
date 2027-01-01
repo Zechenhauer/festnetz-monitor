@@ -2,6 +2,13 @@
   {
     "name": "Ruth",
     "number": "0284125458",
+    "duration": "83",
+    "type": "incoming",
+    "timestamp": "2027-01-01T11:06:07"
+  },
+  {
+    "name": "Ruth",
+    "number": "0284125458",
     "duration": "118",
     "type": "outgoing",
     "timestamp": "2026-12-31T17:46:41"
